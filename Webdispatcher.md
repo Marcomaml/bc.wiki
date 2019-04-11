@@ -1,4 +1,4 @@
-SAP Web Dispatcher is a **load balancer** and ### ### **reverse proxy** that can be used with different web application server backends:
+SAP Web Dispatcher is a **load balancer** and  **reverse proxy** that can be used with different web application server backends:
 
 SAP NetWeaver Application Server ABAP
 SAP NetWeaver Application Server Java
